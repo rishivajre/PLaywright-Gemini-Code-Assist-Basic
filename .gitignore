@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Playwright test output
+test-results/
+playwright-report/
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Sensitive config
+config/*.local.js
